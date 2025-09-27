@@ -1,0 +1,23 @@
+[
+  {
+    "id": "show_passwords",
+    "name": "Reveal Passwords",
+    "icon": "🔑",
+    "desc": "Changes password fields to text fields to make them visible.",
+    "code": "(function(){document.querySelectorAll('input[type=password]').forEach(function(p){p.type='text'})})();"
+  },
+  {
+    "id": "page_zoom_in",
+    "name": "Zoom In (25%)",
+    "icon": "➕",
+    "desc": "Increases the page zoom level by 25%.",
+    "code": "(function(){var z=document.body.style.zoom;document.body.style.zoom=(z?parseFloat(z):1)+0.25})();"
+  },
+  {
+    "id": "page_zoom_out",
+    "name": "Zoom Out (25%)",
+    "icon": "➖",
+    "desc": "Decreases the page zoom level by 25%.",
+    "code": "(function(){var z=document.body.style.zoom;document.body.style.zoom=(z?parseFloat(z):1)-0.25})();"
+  }
+]
